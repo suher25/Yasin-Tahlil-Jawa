@@ -1,0 +1,6 @@
+{
+  "name": "Majlis Yasin & Tahlil",
+  "description": "Aplikasi bacaan Surat Yasin, Tahlil lengkap tradisi Jawa, Doa Arwah, serta hitungan selamatan dengan tulisan Arab, Latin, dan terjemahan Bahasa Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

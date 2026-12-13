@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Majlis Yasin &amp; Tahlil — Bacaan Arab, Latin &amp; Doa Arwah Tradisi Jawa</title>
+    <meta name="description" content="Aplikasi bacaan Surat Yasin, Tahlil lengkap tradisi Jawa, Doa Arwah, serta hitungan selamatan dengan tulisan Arab, Latin, dan terjemahan Bahasa Indonesia." />
+    <meta property="og:title" content="Majlis Yasin &amp; Tahlil" />
+    <meta property="og:description" content="Bacaan Surat Yasin 83 ayat, Tahlil lengkap tradisi Jawa, Doa Arwah, dan hitungan selamatan." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('majlis_yasin_prefs_v1');
+          if (raw) {
+            var prefs = JSON.parse(raw);
+            if (prefs && prefs.theme === 'light') {
+              document.documentElement.classList.remove('dark');
+            } else {
+              document.documentElement.classList.add('dark');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#FBF9F5] text-[#1C1917] dark:bg-[#0D100E] dark:text-[#F2EFE9] antialiased selection:bg-[#14532D]/15 selection:text-[#14532D] dark:selection:bg-[#4ADE80]/20 dark:selection:text-[#BBF7D0]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
